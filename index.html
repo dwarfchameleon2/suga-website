@@ -12,8 +12,15 @@
       name="keywords"
       content="SUGA Ecosystem, food delivery app, food discovery app, local chefs, local food vendors, food ordering, delivery riders, African food app"
     />
+    <meta
+      name="robots"
+      content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    />
+    <link rel="canonical" href="__SITE_URL__/" />
     <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_US" />
     <meta property="og:site_name" content="SUGA Ecosystem" />
+    <meta property="og:url" content="__SITE_URL__/" />
     <meta
       property="og:title"
       content="SUGA Ecosystem – Discover Great Food, Local Chefs & Delivery"
@@ -22,7 +29,11 @@
       property="og:description"
       content="SUGA brings food lovers, local chefs, food vendors, and delivery riders together in one connected mobile experience. Discover. Connect. Enjoy."
     />
-    <meta property="og:image" content="/assets/aistudio/suga-banner_7291e907.png" />
+    <meta property="og:image" content="__SITE_URL__/assets/aistudio/suga-banner_7291e907.png" />
+    <meta
+      property="og:image:alt"
+      content="SUGA Ecosystem connecting local chefs, food lovers, and delivery riders"
+    />
     <meta name="twitter:card" content="summary_large_image" />
     <meta
       name="twitter:title"
@@ -32,9 +43,15 @@
       name="twitter:description"
       content="Discover great food, connect with local chefs and food vendors, and enjoy smooth food ordering and delivery with SUGA Ecosystem."
     />
-    <meta name="twitter:image" content="/assets/aistudio/suga-banner_7291e907.png" />
+    <meta name="twitter:image" content="__SITE_URL__/assets/aistudio/suga-banner_7291e907.png" />
+    <meta
+      name="twitter:image:alt"
+      content="SUGA Ecosystem connecting local chefs, food lovers, and delivery riders"
+    />
     <meta name="theme-color" content="#FF5C1A" />
     <link rel="icon" type="image/png" href="/assets/aistudio/suga-logo_b3c70f26.png" />
+    <link rel="apple-touch-icon" href="/assets/aistudio/suga-logo_b3c70f26.png" />
+    <link rel="manifest" href="/site.webmanifest" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -44,16 +61,36 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "MobileApplication",
-        "name": "SUGA Ecosystem",
-        "applicationCategory": "FoodEstablishmentReservation",
-        "operatingSystem": "Android",
-        "description": "A social food discovery and delivery ecosystem connecting food lovers, local chefs, food vendors, and delivery riders.",
-        "offers": {
-          "@type": "Offer",
-          "price": "0",
-          "priceCurrency": "USD"
-        }
+        "@graph": [
+          {
+            "@type": "Organization",
+            "name": "SUGA Ecosystem",
+            "url": "__SITE_URL__/",
+            "logo": "__SITE_URL__/assets/aistudio/suga-logo_b3c70f26.png",
+            "slogan": "Discover. Connect. Enjoy.",
+            "description": "A social food discovery and delivery ecosystem connecting food lovers, local chefs, local food vendors, and delivery riders."
+          },
+          {
+            "@type": "WebSite",
+            "name": "SUGA Ecosystem",
+            "url": "__SITE_URL__/"
+          },
+          {
+            "@type": "MobileApplication",
+            "name": "SUGA Ecosystem",
+            "applicationCategory": "FoodEstablishmentReservation",
+            "operatingSystem": "Android",
+            "softwareVersion": "1.0.1",
+            "downloadUrl": "https://github.com/DwarfChameleon/suga/releases/download/SUGA-1.0.1/suga.apk",
+            "image": "__SITE_URL__/assets/aistudio/suga-banner_7291e907.png",
+            "description": "A social food discovery and delivery ecosystem connecting food lovers, local chefs, food vendors, and delivery riders.",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            }
+          }
+        ]
       }
     </script>
   </head>
